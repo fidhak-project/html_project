@@ -1,0 +1,192 @@
+
+.nav{
+    justify-content: space-around;
+    color: #fff;
+    background-color: black;
+}
+li a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color:#fff;
+}
+.main{
+    display:flex;
+    gap: 45px;
+    height: 80vh;
+    justify-content: flex-start;
+    background-image: url(images/pizza-4952508_1280.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.mainText{
+    margin-top: 55px;
+    margin-left: 70px;
+    color: #fff;
+}
+.mainText h1{
+    font-size: 45px;
+}
+.mainText p{
+    margin-top: 1.5rem;
+    color: rgb(204, 217, 228);
+}
+.mainText button{
+    width: 140px;
+    height: 38px;
+    background-color: rgb(240, 135, 23);
+    color: #fff;
+    border: none;
+    margin-top: 1.5rem;
+    font-size: 18px;
+    cursor: pointer;
+}
+.foods{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 56px;
+    justify-content: center;
+}
+.foods img{
+    width: 100%;
+
+}
+.card{
+    width: 300px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+.card p{
+    padding: 12px;
+}
+.card button{
+    width: 100px;
+    height: 30px;
+    font-size: 1rem;
+    background-color: rgb(244, 126, 84);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.reviews{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 55px;
+}
+.reviewCard{
+    width: 300px;
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 12px;
+}
+.reviews img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.trendFood{
+    position: relative;
+    width: 900px;
+    height: 300px;
+    margin: auto;
+    overflow: hidden;
+}
+.trendFood .trends{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    overflow: hidden;
+    margin: auto;
+    transition: all 1s ease;
+}
+.trends img{
+    width: 280px;
+    background-color: #fff;
+    padding: 4px;
+}
+#contact h1{
+    text-align: center;
+    color: black;
+    
+}
+#contact{
+    padding: 25px 0 25px 0;;
+}
+.contact_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 100px 0 100px;
+    flex-wrap: wrap;
+}
+.contact_col{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+.contact_col p h3{
+   font-weight: bold;
+   color: #fff;
+   margin: 10px;
+
+}
+.contact_col h3{
+    color: #fff;
+}
+.contact_col p{
+    text-decoration: none;
+    color: #fff;
+}
+.social a{
+    color:  rgb(244, 126, 84);
+    margin: 3px;
+
+}
+.contact_col form{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(244, 126, 84);
+    width: 70%;
+    padding: 20px 40px 20px 20px;
+}
+.contact_col form h2{
+    text-align: center;
+    font-family: cursive;
+}
+.contact_col form input{
+    width: 100%;
+    height: 17pt;
+    padding: 5px;
+    margin: 5px;
+}
+.contact_col form textarea{
+    width: 100%;
+    padding: 5px;
+    margin: 5px;
+}
+.contact_col form button{
+    margin: auto;
+    padding: 10px;
+
+}
+.footer{
+    background-color: #fff;
+    padding: 20px;
+    position: relative;
+}
+.footer h5{
+    text-align: center;
+    color: magenta;
+}
+.footer h5 a{
+    text-decoration: none;
+}
